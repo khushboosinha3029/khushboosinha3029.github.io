@@ -34,7 +34,7 @@ nav .scroll{display:flex;gap:18px}
 nav .scroll a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:10px 0;white-space:nowrap}
 nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--claret);text-decoration:underline}
 </style>
-<nav><div class="wrap"><b>Khushboo Sinha</b><div class="scroll"><a href="#about">About</a><a href="#projects">Projects</a><a href="#business">Experience</a><a href="#courses">Coursework</a><a href="#skills">Skills</a><a href="Khushboo_Sinha_Resume1.pdf">Resume</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>Khushboo Sinha</b><div class="scroll"><a href="#about">About</a><a href="#projects">Projects</a><a href="#genai">Gen AI</a><a href="#business">Experience</a><a href="#courses">Coursework</a><a href="#skills">Skills</a><a href="Khushboo_Sinha_Resume1.pdf">Resume</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
 header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
@@ -176,6 +176,30 @@ header svg{width:100%;height:auto;display:block}
 </section>
 
 <style>
+#genai{background:light-dark(#0d7680,#0a4f56);color:#fff}
+#genai .lede{color:#d8f0f1}
+#genai .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.gc{background:#ffffff17;border-radius:6px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.gc .meta{color:#ffd2c6}
+.gc h3{font-size:22px}
+.gc p{margin:0;color:#e7f6f7}
+.gc .tools span{border-color:#ffffff66}
+@media(max-width:760px){#genai .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="genai" class="band">
+ <div class="wrap">
+  <h2>Generative AI</h2>
+  <p class="lede">I use generative AI as an analyst's tool, and I study how to use it responsibly. It is a growing part of my MSBA.</p>
+  <div class="grid">
+   <article class="gc"><span class="meta">Foundations of Marketing · Fall 2026 · Solo</span><h3>Data analysis with Google Gemini</h3><p>Wrote a chain of prompts that set Gemini up as an expert analyst, then had it describe a pricing dataset of 351 diamonds, run a linear regression on carat, color and clarity, build a results table and chart, and export the chart.</p><div class="tools"><span>Google Gemini</span><span>Prompt design</span><span>Regression</span><span>Data visualization</span></div></article>
+   <article class="gc"><span class="meta">Foundations of Marketing · Fall 2026 · Solo</span><h3>Responsible AI and data privacy</h3><p>Studied real cases where AI caused harm, such as an automated English test that failed fluent speakers because of their accent, and reflected on what this means for companies that use AI and customer data.</p><div class="tools"><span>AI ethics</span><span>Data privacy</span><span>Bias</span></div></article>
+   <article class="gc"><span class="meta">Capstone · January to June 2027 · Team</span><h3>Generative AI market intelligence</h3><p>A six-month project with a real company sponsor, a health insurer: using generative AI to track competitors and turn market news into insight the business can act on.</p><div class="tools"><span>Generative AI</span><span>Competitive intelligence</span><span>Strategy</span></div></article>
+   <article class="gc"><span class="meta">Winter 2027</span><h3>Deep Learning and AI Applications</h3><p>My elective on neural networks and the AI models behind today's tools.</p><div class="tools"><span>Deep learning</span><span>Neural networks</span></div></article>
+  </div>
+ </div>
+</section>
+
+<style>
 #more{background:var(--paper)}
 #more .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .mini{border-top:3px solid var(--ink);padding-top:16px}
@@ -187,7 +211,7 @@ header svg{width:100%;height:auto;display:block}
 <section id="more" class="band">
  <div class="wrap">
   <h2>More work</h2>
-  <p class="lede">Smaller assignments and what's coming next.</p>
+  <p class="lede">Individual assignments and smaller team projects from my first two quarters.</p>
   <div class="grid" id="minis"></div>
  </div>
 </section>
@@ -286,12 +310,15 @@ document.getElementById('projs').innerHTML=projs.map(function(p){
  return '<article class="proj"><div><span class="meta">'+p.m+'</span><h3>'+p.t+'</h3><p class="q">'+p.q+'</p><p>'+p.d+'</p><p class="role"><b>My role.</b> '+p.role+'</p><div class="tools">'+p.tools.map(function(x){return '<span>'+x+'</span>'}).join('')+'</div>'+(p.links.length?'<div class="links">'+p.links.map(function(l){return '<a href="'+l[1]+'">'+l[0]+'</a>'}).join('')+'</div>':'')+'</div><div class="chart"><h4>'+p.ch+'</h4>'+p.bars.map(bar).join('')+'<div class="big">'+p.big.map(function(b){return '<div><strong>'+b[0]+'</strong><span>'+b[1]+'</span></div>'}).join('')+'</div><p class="note">Source: team final report.</p></div></article>'}).join('');
 
 const minis=[
- {m:'Team · Pricing',t:'Airline fare analysis',p:'Compared nonstop economy fares from Los Angeles to Chicago, New York and Miami across four airlines, departure dates, booking windows and search times, and turned the pricing patterns into business recommendations.'},
- {m:'Solo · Marketing',t:'Who should Chipotle target?',p:'Grouped 313 survey respondents into three customer segments with k-means clustering in Excel, compared three and four segments, and recommended targeting the largest one, the Easygoing Taste-First Planners.'},
- {m:'Solo · Data management',t:'Data modeling and SQL',p:'Turned business requirements into entity-relationship models and relational database designs, and wrote SQL queries, including in Google BigQuery.'},
- {m:'Solo · Marketing',t:'Google Analytics, four modules',p:'Worked through Google Analytics from setup to reporting and linking it with other Google tools, alongside my Google Analytics certificate.'},
- {m:'Delhi School of Economics · Research',t:'Survey research on digital behavior',p:'Survey research on how people interact online, using sampling, descriptive statistics, regression and confidence intervals. Earlier, ethnographic field research in Kerala and Delhi, including a documentary on rural-to-urban migration.'},
- {next:1,m:'Capstone · January to June 2027',t:'AI market intelligence for a health insurer',p:'A six-month project with a real company sponsor: using generative AI to track competitors and turn market news into insight the business can use.'}
+ {m:'Pricing · 2026 · Team',t:'Airline fare analysis',p:'Compared nonstop economy fares from Los Angeles to Chicago, New York and Miami across four airlines, departure dates, booking windows and search times, and turned the pricing patterns into business recommendations.'},
+ {m:'Marketing · Fall 2026 · Team',t:'Which Red Bull ads actually sell?',p:'Ran multiple regressions of weekly sales on spending in seven ad channels. Ad spend explained 68% of the changes in sales, and each extra dollar on Instagram or Facebook brought in about $73, while Twitter and YouTube showed no clear effect.'},
+ {m:'Marketing · Fall 2026 · Solo',t:'Harvard data analytics simulation',p:'Ran a consumer-product business in a Harvard Business Publishing simulation, using descriptive, predictive and prescriptive analytics to decide what to make and how to market it. My best run earned $305.4M in cumulative profit.'},
+ {m:'Marketing · Fall 2026 · Solo',t:'Who should Chipotle target?',p:'Grouped 313 survey respondents into three customer segments with k-means clustering in Excel, compared three and four segments, and recommended targeting the largest one, the Easygoing Taste-First Planners.'},
+ {m:'Data management · Fall 2026 · Solo',t:'Data modeling and SQL',p:'Designed entity-relationship diagrams and relational database schemas from business requirements, and wrote SQL queries to answer questions on real datasets, such as 10,506 rows of top US baby names by state.'},
+ {m:'Machine learning · Fall 2026 · Solo',t:'Machine learning toolkit',p:'Individual assignments building and comparing Naive Bayes, decision tree, logistic regression and ensemble models, and judging them with proper model evaluation.'},
+ {m:'Data and programming · Fall 2026 · Solo',t:'Python data analysis',p:'Weekly work in pandas: cleaning data, grouping and summarizing it, and building data visualizations in Jupyter notebooks.'},
+ {m:'Marketing · Fall 2026 · Solo',t:'Google Analytics, four modules',p:'Worked through Google Analytics from setup to reporting and linking it with other Google tools, alongside my Google Analytics certificate.'},
+ {m:'Delhi School of Economics · Research',t:'Survey research on digital behavior',p:'Survey research on how people interact online, using sampling, descriptive statistics, regression and confidence intervals. Earlier, ethnographic field research in Kerala and Delhi, including a documentary on rural-to-urban migration.'}
 ];
 document.getElementById('minis').innerHTML=minis.map(function(c){return '<article class="mini'+(c.next?' next':'')+'"><span class="meta">'+c.m+'</span><h3>'+c.t+'</h3><p>'+c.p+'</p></article>'}).join('');
 
@@ -303,7 +330,7 @@ const steps=[
 document.getElementById('steps').innerHTML=steps.map(function(s){return '<article class="step"><span class="when">'+s.w+'</span><h3>'+s.t+'</h3><p>'+s.p+'</p><ul>'+s.l.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></article>'}).join('');
 
 const sk=[
- ['Analytics',['Python (pandas, scikit-learn)','SQL','BigQuery','Advanced Excel','MATLAB','STATA','Regression','Hypothesis testing','ANOVA','Clustering','Forecasting','Data modeling','Survey research']],
+ ['Analytics',['Python (pandas, scikit-learn)','SQL','BigQuery','Advanced Excel','MATLAB','STATA','Regression','Hypothesis testing','ANOVA','Clustering','Forecasting','Data modeling','Survey research','Naive Bayes','Decision trees','Ensemble models','Generative AI (Google Gemini)','Prompt design']],
  ['Business',['Business development','Corporate strategy','Market and competitor research','Pricing analysis','Partnerships','E-commerce','Supply chain coordination','Cross-functional leadership']],
  ['Marketing and media',['Google Ads','YouTube ads','Instagram ads','Google Analytics','Customer segmentation','Content strategy','On-camera presenting']],
  ['Education and certificates',['MSBA, UC Irvine (Aug 2027)','MA Sociology, Delhi School of Economics','BA (Hons) Sociology, Lady Shri Ram College','Google Analytics certificate','Mastering Programming with MATLAB, Vanderbilt (Coursera)','Global Career Counsellor, UCLA Extension','Head Girl, Army Public School Kolkata']]
