@@ -34,12 +34,12 @@ nav .scroll{display:flex;gap:18px}
 nav .scroll a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:10px 0;white-space:nowrap}
 nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--claret);text-decoration:underline}
 </style>
-<nav><div class="wrap"><b>Khushboo Sinha</b><div class="scroll"><a href="#about">About</a><a href="#projects">Projects</a><a href="#business">Experience</a><a href="#skills">Skills</a><a href="Khushboo_Sinha_Resume1.pdf">Resume</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>Khushboo Sinha</b><div class="scroll"><a href="#about">About</a><a href="#projects">Projects</a><a href="#business">Experience</a><a href="#courses">Coursework</a><a href="#skills">Skills</a><a href="Khushboo_Sinha_Resume1.pdf">Resume</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
 header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-header h1{font-size:clamp(40px,5.5vw,60px);margin-bottom:10px}
-header .tag{font-size:19px;font-weight:600;color:var(--claret);margin:0 0 18px}
+header h1{font-size:clamp(36px,5.2vw,58px);margin-bottom:18px}
+header .tag{font-size:18px;font-weight:600;color:var(--claret);margin:0 0 12px}
 header p{font-size:17.5px;max-width:50ch;margin:0 0 26px;color:var(--mute)}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
@@ -55,9 +55,9 @@ header svg{width:100%;height:auto;display:block}
 <header class="band">
  <div class="wrap">
   <div>
-   <h1>Khushboo Sinha</h1>
-   <p class="tag">Business analytics · Strategy · Business development</p>
-   <p>I'm Khushboo, an MSBA candidate at UC Irvine's Paul Merage School of Business. Before this I spent 9+ years in India in business development and strategy across consumer products, digital media and nonprofit work. Now I combine that business sense with surveys, regression and machine learning.</p>
+   <p class="tag">Khushboo Sinha · MSBA, UC Irvine</p>
+   <h1>I turn data and AI into better business decisions</h1>
+   <p>I bring 9+ years of business development and strategy across consumer products, digital media and nonprofit work in India. At UC Irvine's Paul Merage School of Business I'm adding machine learning, AI, marketing analytics, forecasting and optimization, so I can help a business decide what to build, who to sell to and how to grow.</p>
    <div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="Khushboo_Sinha_Resume1.pdf">Resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/khushboosinha1">LinkedIn</a><a class="btn" href="#contact">Get in touch</a></div>
   </div>
   <svg viewBox="0 0 560 430" role="img" aria-label="Illustration: a newspaper front page with a headline chart next to a phone showing an ad campaign whose results climb">
@@ -170,7 +170,7 @@ header svg{width:100%;height:auto;display:block}
 <section id="projects" class="band">
  <div class="wrap">
   <h2>Projects</h2>
-  <p class="lede">Each project starts with a business question and ends with a recommendation. The charts show real results from the final reports.</p>
+  <p class="lede">Marketing, machine learning and forecasting projects. Each one starts with a business question and ends with a recommendation. The charts show real results from the final reports.</p>
   <div id="projs"></div>
  </div>
 </section>
@@ -189,6 +189,30 @@ header svg{width:100%;height:auto;display:block}
   <h2>More work</h2>
   <p class="lede">Smaller assignments and what's coming next.</p>
   <div class="grid" id="minis"></div>
+ </div>
+</section>
+
+<style>
+#courses .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+#courses h3{font-size:20px;padding-top:14px;border-top:3px solid var(--ink);margin-bottom:10px}
+#courses ul{list-style:none;margin:0;padding:0}
+#courses li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+#courses li span{display:block;font-size:13.5px;font-weight:600;color:var(--teal)}
+#courses li span.now{color:var(--claret)}
+#courses li span.later{color:var(--mute);font-weight:500}
+@media(max-width:1000px){#courses .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){#courses .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="courses" class="band">
+ <div class="wrap">
+  <h2>What I'm studying</h2>
+  <p class="lede">The MSBA at UC Irvine covers far more than one kind of problem. Here is my coursework, from finished to planned.</p>
+  <div class="grid">
+   <div><h3>AI and machine learning</h3><ul><li>Machine Learning for Analytics<span>Done, Fall 2026</span></li><li>Deep Learning and AI Applications<span class="now">Winter 2027</span></li><li>Natural Language Processing<span class="later">Planned</span></li><li>Predictive Analytics<span class="later">Planned</span></li></ul></div>
+   <div><h3>Marketing and customers</h3><ul><li>Foundations of Marketing<span>Done, Fall 2026</span></li><li>Customer and Social Analytics<span class="now">Winter 2027</span></li><li>Marketing Analytics<span class="later">Planned</span></li></ul></div>
+   <div><h3>Strategy and operations</h3><ul><li>Management Science for Analytics (optimization)<span class="now">Winter 2027</span></li><li>Capstone: generative AI market intelligence<span class="now">Jan to Jun 2027</span></li><li>Supply Chain Analytics<span class="later">Planned</span></li><li>Applied Forecasting<span class="later">Planned</span></li></ul></div>
+   <div><h3>Data and programming</h3><ul><li>Foundations of Business Analytics (Python)<span>Done, Summer 2026</span></li><li>Statistics for Data Science<span>Done, Summer 2026</span></li><li>Data and Programming for Analytics<span>Done, Fall 2026</span></li><li>Business Data Management (SQL)<span>Done, Fall 2026</span></li></ul></div>
+  </div>
  </div>
 </section>
 
